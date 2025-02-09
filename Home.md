@@ -9,7 +9,7 @@ This mod and it's assets are currently exclusive to the Visions SMP, unless stat
 Code, however, is listed under the GNU General Public License.
 
 
-**Play the mod at the Visions SMP here:**
+**Play the mod at the Visions SMP:**
 
 https://discord.gg/sjb3kdc9fK
 
