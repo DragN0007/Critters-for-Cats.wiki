@@ -8,6 +8,7 @@ Critters for Cats is a small mod commissioned by the Visions SMP which adds smal
 This mod and it's assets are currently exclusive to the Visions SMP, unless stated otherwise. Assets are licensed under All Rights Reserved (DragN0007).
 Code, however, is listed under the GNU General Public License.
 
+## Discords
 
 **Play the mod at the Visions SMP:**
 
