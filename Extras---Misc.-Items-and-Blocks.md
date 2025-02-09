@@ -9,3 +9,10 @@ They can be crafted into one Bone Meal each, or kept as a simple trinket.
 Bird nests can be found in Forests, either on the ground or on top of trees. When broken, they drop 1-3 small bird eggs which can be eaten as a quick snack.
 
 ![image](https://github.com/user-attachments/assets/9b732bc0-a47c-4b48-b1b8-cd4cfbc9c89a)
+
+## Vole Burrows
+
+Vole Burrows can come in a Dirt or Snow variety. When broken, they have a chance to disturb and pull up a vole, which will instantly run from the player. They also drop sticks, dirt, snow, and sometimes small animal bones.
+
+![image](https://github.com/user-attachments/assets/9d1f0070-fe5f-4d08-84a0-4407525d2a09)
+
