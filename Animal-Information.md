@@ -39,4 +39,4 @@ Coyotes are aggressive canines that live in Forests, Savannas, and Hot biomes. W
 
 While being a formidable opponent, they do drop trophies and meat, such as Coyote Teeth, a Coyote Heart which can be eaten for a short Strength buff, and occasionally a Coyote Skull which can be placed as a trophy.
 
-![image](https://github.com/user-attachments/assets/0e5f6e98-7fcd-4706-9745-f07b97fed309)
+![image](https://github.com/user-attachments/assets/5449a1d3-7d25-47d8-9161-f69b97db1eed)
