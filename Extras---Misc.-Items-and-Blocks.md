@@ -16,3 +16,7 @@ Vole Burrows can come in a Dirt or Snow variety. When broken, they have a chance
 
 ![image](https://github.com/user-attachments/assets/9d1f0070-fe5f-4d08-84a0-4407525d2a09)
 
+
+## Bug Logs
+
+Bug Logs can be found in Forests, and look like a small oak log. They can be broken for 1-2 Beetles and 0-2 Grubs, which can each be eaten for 1 hunger bar each.
