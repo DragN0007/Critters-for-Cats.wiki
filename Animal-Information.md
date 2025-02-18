@@ -56,3 +56,10 @@ Small Fish are freshwater food sources that often spawn in Rivers and Swamps, an
 When killed, they drop themselves and may drop a Small Fish Skeleton and/ or Small Fish Scales.
 
 ![image](https://github.com/user-attachments/assets/138a86c2-5c11-46be-872a-fdc33fa535e7)
+
+## Small Frog
+
+Small Frogs can be found in Swamp biomes. When approached normally, they'll skitter away from the player, yet aren't quite as fast as other small animals. To approach one, make sure to crouch up to it to stay hidden from its view. It'll be easier to land a hit this way!
+
+![image](https://github.com/user-attachments/assets/c8fb8b30-78e9-40cf-82ab-e969d86cdf62)
+
