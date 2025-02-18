@@ -31,6 +31,8 @@ Beetles live in pretty much any Overworld biome. When approached normally, they'
 
 Beetles can also be obtained by breaking Bug Logs, which can be found in Forests.
 
+Beetles simply drop themselves, and can be eaten as a quick snack.
+
 ![image](https://github.com/user-attachments/assets/d28445e9-6350-46a6-be04-5b0a58112585)
 
 ## Coyote
@@ -40,3 +42,17 @@ Coyotes are aggressive canines that live in Forests, Savannas, and Hot biomes. W
 While being a formidable opponent, they do drop trophies and meat, such as Coyote Teeth, occasionally a Coyote Heart which can be eaten for a short Strength buff, and occasionally a Coyote Skull which can be placed as a trophy.
 
 ![image](https://github.com/user-attachments/assets/635ab226-c39f-479e-afff-dc3290f8e0f3)
+
+## Songbird
+
+Songbirds are small birds that live in Forests. They flutter around the trees effortlessly, and can provide a nice meal for player cats, provided they can catch one!
+
+![image](https://github.com/user-attachments/assets/c7cc02b2-bd86-4dbe-bbfd-2a983f4a56fa)
+
+## Small Fish
+
+Small Fish are freshwater food sources that often spawn in Rivers and Swamps, and can occasionally spawn in Plains ponds. They can group up into a school of up to 5 Small Fish and will often be found traveling in schools of at least 2 or more.
+
+When killed, they drop themselves and may drop a Small Fish Skeleton and/ or Small Fish Scales.
+
+![image](https://github.com/user-attachments/assets/138a86c2-5c11-46be-872a-fdc33fa535e7)
