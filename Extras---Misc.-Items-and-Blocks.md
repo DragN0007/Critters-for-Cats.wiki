@@ -16,6 +16,11 @@ Vole Burrows can come in a Dirt or Snow variety. When broken, they have a chance
 
 ![image](https://github.com/user-attachments/assets/9d1f0070-fe5f-4d08-84a0-4407525d2a09)
 
+## Mouse Burrows
+
+Mouse Burrows can come in a Dirt variety. When broken, they have a chance to disturb and pull up a mouse, which will instantly run from the player. They also drop sticks, dirt, and sometimes small animal bones.
+
+![image](https://github.com/user-attachments/assets/7491bce5-55ca-4908-9b25-41a87f9a29d2)
 
 ## Bug Logs
 
