@@ -15,7 +15,7 @@ V-Wolves are large, aggressive canines that live in Taigas and Snowy biomes. Whe
 
 ## V-Fox
 
-V-Foxes are small, aggressive canines that live in Taigas and Forests. When approached, they'll target the player cat and take chase. If a fox is fought and brought down to 33% health or less, it'll attempt to run away from the defender. V-Foxes are not often found in groups, but can be found in pairs occasionally. Their small stature allows for them to enter any area a cat can squeeze into, proving them a dangerous opponent in tight areas.
+V-Foxes are small, aggressive canines that live in Taigas and Forests. When approached, they'll target the player cat and take chase. If a fox is fought and brought down to 33% health or less, it'll attempt to run away from the defender. V-Foxes are not often found in groups, but can be found in pairs occasionally. Their small stature allows for them to enter any area a cat can squeeze into, proving them a dangerous opponent in tight areas. They can also walk on Powdered Snow without sinking in.
 
 ![image](https://github.com/user-attachments/assets/72159621-e121-4ff5-a208-442266f73dac)
 
