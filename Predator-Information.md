@@ -21,7 +21,7 @@ V-Foxes are small, aggressive canines that live in Taigas and Forests. When appr
 
 ## Snake
 
-Snakes can be found in Forests, Swamps, Deserts, and other Hot biomes.
+Snakes can be found in Forests and Hot biomes.
 
 Some snakes are not venomous, while some _are_. There are three types of snake: Non-Venomous, Venomous, and Lethal. Non-Venomous snakes are neutral and won't attack unless provoked, while Venomous and Lethal snakes will attack if a player cat strolls too close. Venomous snakes apply Poison to their prey when struck, and Lethal snakes apply Wither.
 
